@@ -1,0 +1,86 @@
+{
+ "duration_s": 69.498,
+ "flash": [
+  129,
+  133
+ ],
+ "fps": 30,
+ "note": "1 hook smoking cracks golden, 2 coal town headframe, 3 landfill pit burn cemetery, 4 seemed out go home, 5 cutaway seam creep tunnels, 6 smoke hot basement, 7 gas station thermometer 172F, 8 sinkhole opens Todd, 9 luckily root cousin pulls, 10 unluckily town above furnace golden, 11 barbecue coals floorboards analogy, 12 dig flood smother buyouts truck, 13 demolished lots handful, 14 graffiti highway soil cover, 15 tidy holiday still burning golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 129
+  },
+  {
+   "id": 2,
+   "a": 129,
+   "b": 284
+  },
+  {
+   "id": 3,
+   "a": 284,
+   "b": 413
+  },
+  {
+   "id": 4,
+   "a": 413,
+   "b": 506
+  },
+  {
+   "id": 5,
+   "a": 506,
+   "b": 663
+  },
+  {
+   "id": 6,
+   "a": 663,
+   "b": 826
+  },
+  {
+   "id": 7,
+   "a": 826,
+   "b": 976
+  },
+  {
+   "id": 8,
+   "a": 976,
+   "b": 1143
+  },
+  {
+   "id": 9,
+   "a": 1143,
+   "b": 1250
+  },
+  {
+   "id": 10,
+   "a": 1250,
+   "b": 1353
+  },
+  {
+   "id": 11,
+   "a": 1353,
+   "b": 1486
+  },
+  {
+   "id": 12,
+   "a": 1486,
+   "b": 1633
+  },
+  {
+   "id": 13,
+   "a": 1633,
+   "b": 1764
+  },
+  {
+   "id": 14,
+   "a": 1764,
+   "b": 1897
+  },
+  {
+   "id": 15,
+   "a": 1897,
+   "b": 2085
+  }
+ ]
+}

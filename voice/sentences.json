@@ -1,0 +1,119 @@
+{
+ "full_duration": 69.49825,
+ "sentence_sum_raw": 72.327874,
+ "scale": 0.9608778214606447,
+ "sentences": [
+  {
+   "sentence": "A town set fire to its rubbish, and the ground has burned for over sixty years.",
+   "start": 0.0,
+   "end": 4.315,
+   "duration": 4.315,
+   "words": 16
+  },
+  {
+   "sentence": "In nineteen sixty-two, Centralia, Pennsylvania, was a busy coal town above rich anthracite seams.",
+   "start": 4.315,
+   "end": 9.484,
+   "duration": 5.169,
+   "words": 14
+  },
+  {
+   "sentence": "Before Memorial Day, firefighters burned the landfill, an old strip-mine pit beside the cemetery.",
+   "start": 9.484,
+   "end": 13.771,
+   "duration": 4.287,
+   "words": 14
+  },
+  {
+   "sentence": "Two days later, the flames seemed out, so everyone went home.",
+   "start": 13.771,
+   "end": 16.862,
+   "duration": 3.091,
+   "words": 11
+  },
+  {
+   "sentence": "But somehow, still debated today, fire reached the coal below and crept through old mine tunnels.",
+   "start": 16.862,
+   "end": 22.117,
+   "duration": 5.255,
+   "words": 16
+  },
+  {
+   "sentence": "For years, smoke rose from cracks, basements grew strangely hot, and carbon monoxide seeped indoors.",
+   "start": 22.117,
+   "end": 27.542,
+   "duration": 5.426,
+   "words": 15
+  },
+  {
+   "sentence": "In nineteen seventy-nine, underground gasoline measured one hundred and seventy-two degrees Fahrenheit.",
+   "start": 27.542,
+   "end": 32.541,
+   "duration": 4.998,
+   "words": 12
+  },
+  {
+   "sentence": "Then, in nineteen eighty-one, the ground opened beneath twelve-year-old Todd Domboski in his grandmother's backyard.",
+   "start": 32.541,
+   "end": 38.109,
+   "duration": 5.568,
+   "words": 15
+  },
+  {
+   "sentence": "Luckily, he grabbed a tree root, and his cousin pulled him from the steaming hole.",
+   "start": 38.109,
+   "end": 41.684,
+   "duration": 3.575,
+   "words": 15
+  },
+  {
+   "sentence": "Unluckily, that hole proved the whole town sat above a furnace.",
+   "start": 41.684,
+   "end": 45.116,
+   "duration": 3.433,
+   "words": 11
+  },
+  {
+   "sentence": "It was like lighting barbecue coals under floorboards, with an endless coal cellar underneath.",
+   "start": 45.116,
+   "end": 49.545,
+   "duration": 4.429,
+   "words": 14
+  },
+  {
+   "sentence": "Attempts to dig, flood, or smother the fire failed, so families accepted buyouts and moved away.",
+   "start": 49.545,
+   "end": 54.43,
+   "duration": 4.885,
+   "words": 16
+  },
+  {
+   "sentence": "By the nineteen nineties, most houses were demolished, and only a handful of residents remained.",
+   "start": 54.43,
+   "end": 58.802,
+   "duration": 4.372,
+   "words": 15
+  },
+  {
+   "sentence": "The cracked old highway became famous for colourful graffiti, until it was covered with soil.",
+   "start": 58.802,
+   "end": 63.231,
+   "duration": 4.429,
+   "words": 15
+  },
+  {
+   "sentence": "Centralia tried to tidy up for one holiday.",
+   "start": 63.231,
+   "end": 66.094,
+   "duration": 2.863,
+   "words": 8
+  },
+  {
+   "sentence": "Underground, the fire is still tidying nothing, and still burning.",
+   "start": 66.094,
+   "end": 69.498,
+   "duration": 3.404,
+   "words": 10
+  }
+ ]
+}

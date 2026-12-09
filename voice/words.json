@@ -1,0 +1,1087 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.093
+ },
+ {
+  "word": "town",
+  "start": 0.133,
+  "end": 0.365
+ },
+ {
+  "word": "set",
+  "start": 0.405,
+  "end": 0.591
+ },
+ {
+  "word": "fire",
+  "start": 0.631,
+  "end": 0.863
+ },
+ {
+  "word": "to",
+  "start": 0.903,
+  "end": 1.042
+ },
+ {
+  "word": "its",
+  "start": 1.082,
+  "end": 1.268
+ },
+ {
+  "word": "rubbish,",
+  "start": 1.308,
+  "end": 1.726
+ },
+ {
+  "word": "and",
+  "start": 1.766,
+  "end": 1.952
+ },
+ {
+  "word": "the",
+  "start": 1.992,
+  "end": 2.178
+ },
+ {
+  "word": "ground",
+  "start": 2.218,
+  "end": 2.543
+ },
+ {
+  "word": "has",
+  "start": 2.583,
+  "end": 2.768
+ },
+ {
+  "word": "burned",
+  "start": 2.808,
+  "end": 3.134
+ },
+ {
+  "word": "for",
+  "start": 3.174,
+  "end": 3.359
+ },
+ {
+  "word": "over",
+  "start": 3.399,
+  "end": 3.631
+ },
+ {
+  "word": "sixty",
+  "start": 3.671,
+  "end": 3.95
+ },
+ {
+  "word": "years.",
+  "start": 3.99,
+  "end": 4.315
+ },
+ {
+  "word": "In",
+  "start": 4.315,
+  "end": 4.458
+ },
+ {
+  "word": "nineteen",
+  "start": 4.498,
+  "end": 4.924
+ },
+ {
+  "word": "sixty-two,",
+  "start": 4.964,
+  "end": 5.486
+ },
+ {
+  "word": "Centralia,",
+  "start": 5.526,
+  "end": 6.048
+ },
+ {
+  "word": "Pennsylvania,",
+  "start": 6.088,
+  "end": 6.752
+ },
+ {
+  "word": "was",
+  "start": 6.792,
+  "end": 6.982
+ },
+ {
+  "word": "a",
+  "start": 7.022,
+  "end": 7.117
+ },
+ {
+  "word": "busy",
+  "start": 7.157,
+  "end": 7.394
+ },
+ {
+  "word": "coal",
+  "start": 7.434,
+  "end": 7.671
+ },
+ {
+  "word": "town",
+  "start": 7.711,
+  "end": 7.949
+ },
+ {
+  "word": "above",
+  "start": 7.989,
+  "end": 8.273
+ },
+ {
+  "word": "rich",
+  "start": 8.313,
+  "end": 8.551
+ },
+ {
+  "word": "anthracite",
+  "start": 8.591,
+  "end": 9.112
+ },
+ {
+  "word": "seams.",
+  "start": 9.152,
+  "end": 9.484
+ },
+ {
+  "word": "Before",
+  "start": 9.484,
+  "end": 9.754
+ },
+ {
+  "word": "Memorial",
+  "start": 9.794,
+  "end": 10.139
+ },
+ {
+  "word": "Day,",
+  "start": 10.179,
+  "end": 10.372
+ },
+ {
+  "word": "firefighters",
+  "start": 10.412,
+  "end": 10.911
+ },
+ {
+  "word": "burned",
+  "start": 10.951,
+  "end": 11.22
+ },
+ {
+  "word": "the",
+  "start": 11.26,
+  "end": 11.414
+ },
+ {
+  "word": "landfill,",
+  "start": 11.454,
+  "end": 11.838
+ },
+ {
+  "word": "an",
+  "start": 11.878,
+  "end": 11.994
+ },
+ {
+  "word": "old",
+  "start": 12.034,
+  "end": 12.187
+ },
+ {
+  "word": "strip-mine",
+  "start": 12.227,
+  "end": 12.65
+ },
+ {
+  "word": "pit",
+  "start": 12.69,
+  "end": 12.844
+ },
+ {
+  "word": "beside",
+  "start": 12.884,
+  "end": 13.153
+ },
+ {
+  "word": "the",
+  "start": 13.193,
+  "end": 13.347
+ },
+ {
+  "word": "cemetery.",
+  "start": 13.387,
+  "end": 13.771
+ },
+ {
+  "word": "Two",
+  "start": 13.771,
+  "end": 13.945
+ },
+ {
+  "word": "days",
+  "start": 13.985,
+  "end": 14.202
+ },
+ {
+  "word": "later,",
+  "start": 14.242,
+  "end": 14.546
+ },
+ {
+  "word": "the",
+  "start": 14.586,
+  "end": 14.759
+ },
+ {
+  "word": "flames",
+  "start": 14.799,
+  "end": 15.103
+ },
+ {
+  "word": "seemed",
+  "start": 15.143,
+  "end": 15.447
+ },
+ {
+  "word": "out,",
+  "start": 15.487,
+  "end": 15.704
+ },
+ {
+  "word": "so",
+  "start": 15.744,
+  "end": 15.874
+ },
+ {
+  "word": "everyone",
+  "start": 15.914,
+  "end": 16.305
+ },
+ {
+  "word": "went",
+  "start": 16.345,
+  "end": 16.562
+ },
+ {
+  "word": "home.",
+  "start": 16.602,
+  "end": 16.862
+ },
+ {
+  "word": "But",
+  "start": 16.862,
+  "end": 17.052
+ },
+ {
+  "word": "somehow,",
+  "start": 17.092,
+  "end": 17.52
+ },
+ {
+  "word": "still",
+  "start": 17.56,
+  "end": 17.845
+ },
+ {
+  "word": "debated",
+  "start": 17.885,
+  "end": 18.265
+ },
+ {
+  "word": "today,",
+  "start": 18.305,
+  "end": 18.637
+ },
+ {
+  "word": "fire",
+  "start": 18.677,
+  "end": 18.914
+ },
+ {
+  "word": "reached",
+  "start": 18.954,
+  "end": 19.334
+ },
+ {
+  "word": "the",
+  "start": 19.374,
+  "end": 19.564
+ },
+ {
+  "word": "coal",
+  "start": 19.604,
+  "end": 19.842
+ },
+ {
+  "word": "below",
+  "start": 19.882,
+  "end": 20.167
+ },
+ {
+  "word": "and",
+  "start": 20.207,
+  "end": 20.397
+ },
+ {
+  "word": "crept",
+  "start": 20.437,
+  "end": 20.722
+ },
+ {
+  "word": "through",
+  "start": 20.762,
+  "end": 21.142
+ },
+ {
+  "word": "old",
+  "start": 21.182,
+  "end": 21.372
+ },
+ {
+  "word": "mine",
+  "start": 21.412,
+  "end": 21.649
+ },
+ {
+  "word": "tunnels.",
+  "start": 21.689,
+  "end": 22.117
+ },
+ {
+  "word": "For",
+  "start": 22.117,
+  "end": 22.309
+ },
+ {
+  "word": "years,",
+  "start": 22.349,
+  "end": 22.687
+ },
+ {
+  "word": "smoke",
+  "start": 22.727,
+  "end": 23.016
+ },
+ {
+  "word": "rose",
+  "start": 23.056,
+  "end": 23.297
+ },
+ {
+  "word": "from",
+  "start": 23.337,
+  "end": 23.577
+ },
+ {
+  "word": "cracks,",
+  "start": 23.617,
+  "end": 24.003
+ },
+ {
+  "word": "basements",
+  "start": 24.043,
+  "end": 24.525
+ },
+ {
+  "word": "grew",
+  "start": 24.565,
+  "end": 24.805
+ },
+ {
+  "word": "strangely",
+  "start": 24.845,
+  "end": 25.327
+ },
+ {
+  "word": "hot,",
+  "start": 25.367,
+  "end": 25.608
+ },
+ {
+  "word": "and",
+  "start": 25.648,
+  "end": 25.841
+ },
+ {
+  "word": "carbon",
+  "start": 25.881,
+  "end": 26.218
+ },
+ {
+  "word": "monoxide",
+  "start": 26.258,
+  "end": 26.692
+ },
+ {
+  "word": "seeped",
+  "start": 26.732,
+  "end": 27.069
+ },
+ {
+  "word": "indoors.",
+  "start": 27.109,
+  "end": 27.542
+ },
+ {
+  "word": "In",
+  "start": 27.542,
+  "end": 27.674
+ },
+ {
+  "word": "nineteen",
+  "start": 27.714,
+  "end": 28.108
+ },
+ {
+  "word": "seventy-nine,",
+  "start": 28.148,
+  "end": 28.762
+ },
+ {
+  "word": "underground",
+  "start": 28.802,
+  "end": 29.328
+ },
+ {
+  "word": "gasoline",
+  "start": 29.368,
+  "end": 29.762
+ },
+ {
+  "word": "measured",
+  "start": 29.802,
+  "end": 30.197
+ },
+ {
+  "word": "one",
+  "start": 30.237,
+  "end": 30.412
+ },
+ {
+  "word": "hundred",
+  "start": 30.452,
+  "end": 30.803
+ },
+ {
+  "word": "and",
+  "start": 30.843,
+  "end": 31.018
+ },
+ {
+  "word": "seventy-two",
+  "start": 31.058,
+  "end": 31.584
+ },
+ {
+  "word": "degrees",
+  "start": 31.624,
+  "end": 31.975
+ },
+ {
+  "word": "Fahrenheit.",
+  "start": 32.015,
+  "end": 32.541
+ },
+ {
+  "word": "Then,",
+  "start": 32.541,
+  "end": 32.798
+ },
+ {
+  "word": "in",
+  "start": 32.838,
+  "end": 32.966
+ },
+ {
+  "word": "nineteen",
+  "start": 33.006,
+  "end": 33.391
+ },
+ {
+  "word": "eighty-one,",
+  "start": 33.431,
+  "end": 33.945
+ },
+ {
+  "word": "the",
+  "start": 33.985,
+  "end": 34.156
+ },
+ {
+  "word": "ground",
+  "start": 34.196,
+  "end": 34.496
+ },
+ {
+  "word": "opened",
+  "start": 34.536,
+  "end": 34.835
+ },
+ {
+  "word": "beneath",
+  "start": 34.875,
+  "end": 35.218
+ },
+ {
+  "word": "twelve-year-old",
+  "start": 35.258,
+  "end": 35.943
+ },
+ {
+  "word": "Todd",
+  "start": 35.983,
+  "end": 36.197
+ },
+ {
+  "word": "Domboski",
+  "start": 36.237,
+  "end": 36.622
+ },
+ {
+  "word": "in",
+  "start": 36.662,
+  "end": 36.79
+ },
+ {
+  "word": "his",
+  "start": 36.83,
+  "end": 37.001
+ },
+ {
+  "word": "grandmother's",
+  "start": 37.041,
+  "end": 37.641
+ },
+ {
+  "word": "backyard.",
+  "start": 37.681,
+  "end": 38.109
+ },
+ {
+  "word": "Luckily,",
+  "start": 38.109,
+  "end": 38.436
+ },
+ {
+  "word": "he",
+  "start": 38.476,
+  "end": 38.585
+ },
+ {
+  "word": "grabbed",
+  "start": 38.625,
+  "end": 38.915
+ },
+ {
+  "word": "a",
+  "start": 38.955,
+  "end": 39.028
+ },
+ {
+  "word": "tree",
+  "start": 39.068,
+  "end": 39.249
+ },
+ {
+  "word": "root,",
+  "start": 39.289,
+  "end": 39.507
+ },
+ {
+  "word": "and",
+  "start": 39.547,
+  "end": 39.693
+ },
+ {
+  "word": "his",
+  "start": 39.733,
+  "end": 39.878
+ },
+ {
+  "word": "cousin",
+  "start": 39.918,
+  "end": 40.172
+ },
+ {
+  "word": "pulled",
+  "start": 40.212,
+  "end": 40.467
+ },
+ {
+  "word": "him",
+  "start": 40.507,
+  "end": 40.652
+ },
+ {
+  "word": "from",
+  "start": 40.692,
+  "end": 40.873
+ },
+ {
+  "word": "the",
+  "start": 40.913,
+  "end": 41.059
+ },
+ {
+  "word": "steaming",
+  "start": 41.099,
+  "end": 41.426
+ },
+ {
+  "word": "hole.",
+  "start": 41.466,
+  "end": 41.684
+ },
+ {
+  "word": "Unluckily,",
+  "start": 41.684,
+  "end": 42.205
+ },
+ {
+  "word": "that",
+  "start": 42.245,
+  "end": 42.482
+ },
+ {
+  "word": "hole",
+  "start": 42.522,
+  "end": 42.759
+ },
+ {
+  "word": "proved",
+  "start": 42.799,
+  "end": 43.13
+ },
+ {
+  "word": "the",
+  "start": 43.17,
+  "end": 43.36
+ },
+ {
+  "word": "whole",
+  "start": 43.4,
+  "end": 43.684
+ },
+ {
+  "word": "town",
+  "start": 43.724,
+  "end": 43.961
+ },
+ {
+  "word": "sat",
+  "start": 44.001,
+  "end": 44.191
+ },
+ {
+  "word": "above",
+  "start": 44.231,
+  "end": 44.515
+ },
+ {
+  "word": "a",
+  "start": 44.555,
+  "end": 44.65
+ },
+ {
+  "word": "furnace.",
+  "start": 44.69,
+  "end": 45.116
+ },
+ {
+  "word": "It",
+  "start": 45.116,
+  "end": 45.24
+ },
+ {
+  "word": "was",
+  "start": 45.28,
+  "end": 45.444
+ },
+ {
+  "word": "like",
+  "start": 45.484,
+  "end": 45.69
+ },
+ {
+  "word": "lighting",
+  "start": 45.73,
+  "end": 46.1
+ },
+ {
+  "word": "barbecue",
+  "start": 46.14,
+  "end": 46.511
+ },
+ {
+  "word": "coals",
+  "start": 46.551,
+  "end": 46.797
+ },
+ {
+  "word": "under",
+  "start": 46.837,
+  "end": 47.084
+ },
+ {
+  "word": "floorboards,",
+  "start": 47.124,
+  "end": 47.659
+ },
+ {
+  "word": "with",
+  "start": 47.699,
+  "end": 47.905
+ },
+ {
+  "word": "an",
+  "start": 47.945,
+  "end": 48.068
+ },
+ {
+  "word": "endless",
+  "start": 48.108,
+  "end": 48.438
+ },
+ {
+  "word": "coal",
+  "start": 48.478,
+  "end": 48.683
+ },
+ {
+  "word": "cellar",
+  "start": 48.723,
+  "end": 49.011
+ },
+ {
+  "word": "underneath.",
+  "start": 49.051,
+  "end": 49.545
+ },
+ {
+  "word": "Attempts",
+  "start": 49.545,
+  "end": 49.943
+ },
+ {
+  "word": "to",
+  "start": 49.983,
+  "end": 50.115
+ },
+ {
+  "word": "dig,",
+  "start": 50.155,
+  "end": 50.376
+ },
+ {
+  "word": "flood,",
+  "start": 50.416,
+  "end": 50.725
+ },
+ {
+  "word": "or",
+  "start": 50.765,
+  "end": 50.898
+ },
+ {
+  "word": "smother",
+  "start": 50.938,
+  "end": 51.291
+ },
+ {
+  "word": "the",
+  "start": 51.331,
+  "end": 51.508
+ },
+ {
+  "word": "fire",
+  "start": 51.548,
+  "end": 51.769
+ },
+ {
+  "word": "failed,",
+  "start": 51.809,
+  "end": 52.162
+ },
+ {
+  "word": "so",
+  "start": 52.202,
+  "end": 52.335
+ },
+ {
+  "word": "families",
+  "start": 52.375,
+  "end": 52.772
+ },
+ {
+  "word": "accepted",
+  "start": 52.812,
+  "end": 53.21
+ },
+ {
+  "word": "buyouts",
+  "start": 53.25,
+  "end": 53.603
+ },
+ {
+  "word": "and",
+  "start": 53.643,
+  "end": 53.82
+ },
+ {
+  "word": "moved",
+  "start": 53.86,
+  "end": 54.125
+ },
+ {
+  "word": "away.",
+  "start": 54.165,
+  "end": 54.43
+ },
+ {
+  "word": "By",
+  "start": 54.43,
+  "end": 54.548
+ },
+ {
+  "word": "the",
+  "start": 54.588,
+  "end": 54.745
+ },
+ {
+  "word": "nineteen",
+  "start": 54.785,
+  "end": 55.139
+ },
+ {
+  "word": "nineties,",
+  "start": 55.179,
+  "end": 55.572
+ },
+ {
+  "word": "most",
+  "start": 55.612,
+  "end": 55.808
+ },
+ {
+  "word": "houses",
+  "start": 55.848,
+  "end": 56.123
+ },
+ {
+  "word": "were",
+  "start": 56.163,
+  "end": 56.36
+ },
+ {
+  "word": "demolished,",
+  "start": 56.4,
+  "end": 56.871
+ },
+ {
+  "word": "and",
+  "start": 56.911,
+  "end": 57.069
+ },
+ {
+  "word": "only",
+  "start": 57.109,
+  "end": 57.305
+ },
+ {
+  "word": "a",
+  "start": 57.345,
+  "end": 57.424
+ },
+ {
+  "word": "handful",
+  "start": 57.464,
+  "end": 57.778
+ },
+ {
+  "word": "of",
+  "start": 57.818,
+  "end": 57.936
+ },
+ {
+  "word": "residents",
+  "start": 57.976,
+  "end": 58.369
+ },
+ {
+  "word": "remained.",
+  "start": 58.409,
+  "end": 58.802
+ },
+ {
+  "word": "The",
+  "start": 58.802,
+  "end": 58.967
+ },
+ {
+  "word": "cracked",
+  "start": 59.007,
+  "end": 59.336
+ },
+ {
+  "word": "old",
+  "start": 59.376,
+  "end": 59.54
+ },
+ {
+  "word": "highway",
+  "start": 59.58,
+  "end": 59.91
+ },
+ {
+  "word": "became",
+  "start": 59.95,
+  "end": 60.238
+ },
+ {
+  "word": "famous",
+  "start": 60.278,
+  "end": 60.566
+ },
+ {
+  "word": "for",
+  "start": 60.606,
+  "end": 60.771
+ },
+ {
+  "word": "colourful",
+  "start": 60.811,
+  "end": 61.222
+ },
+ {
+  "word": "graffiti,",
+  "start": 61.262,
+  "end": 61.674
+ },
+ {
+  "word": "until",
+  "start": 61.714,
+  "end": 61.961
+ },
+ {
+  "word": "it",
+  "start": 62.001,
+  "end": 62.124
+ },
+ {
+  "word": "was",
+  "start": 62.164,
+  "end": 62.329
+ },
+ {
+  "word": "covered",
+  "start": 62.369,
+  "end": 62.698
+ },
+ {
+  "word": "with",
+  "start": 62.738,
+  "end": 62.944
+ },
+ {
+  "word": "soil.",
+  "start": 62.984,
+  "end": 63.231
+ },
+ {
+  "word": "Centralia",
+  "start": 63.231,
+  "end": 63.818
+ },
+ {
+  "word": "tried",
+  "start": 63.858,
+  "end": 64.21
+ },
+ {
+  "word": "to",
+  "start": 64.25,
+  "end": 64.426
+ },
+ {
+  "word": "tidy",
+  "start": 64.466,
+  "end": 64.76
+ },
+ {
+  "word": "up",
+  "start": 64.8,
+  "end": 64.976
+ },
+ {
+  "word": "for",
+  "start": 65.016,
+  "end": 65.251
+ },
+ {
+  "word": "one",
+  "start": 65.291,
+  "end": 65.526
+ },
+ {
+  "word": "holiday.",
+  "start": 65.566,
+  "end": 66.094
+ },
+ {
+  "word": "Underground,",
+  "start": 66.094,
+  "end": 66.685
+ },
+ {
+  "word": "the",
+  "start": 66.725,
+  "end": 66.907
+ },
+ {
+  "word": "fire",
+  "start": 66.947,
+  "end": 67.174
+ },
+ {
+  "word": "is",
+  "start": 67.214,
+  "end": 67.35
+ },
+ {
+  "word": "still",
+  "start": 67.39,
+  "end": 67.663
+ },
+ {
+  "word": "tidying",
+  "start": 67.703,
+  "end": 68.066
+ },
+ {
+  "word": "nothing,",
+  "start": 68.106,
+  "end": 68.515
+ },
+ {
+  "word": "and",
+  "start": 68.555,
+  "end": 68.737
+ },
+ {
+  "word": "still",
+  "start": 68.777,
+  "end": 69.049
+ },
+ {
+  "word": "burning.",
+  "start": 69.089,
+  "end": 69.498
+ }
+]
